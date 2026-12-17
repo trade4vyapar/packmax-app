@@ -23,7 +23,7 @@ export const siteData = {
         adhesive: "Acrylic / Hotmelt",
         thickness: "45-50 Micron"
       },
-      image: "/images/tapes/amazon-prime-tape.webp"
+      image: "/images/tapes/amazon-prime-tape-v2.webp"
     },
     {
       id: "amazon-tape",
@@ -38,7 +38,7 @@ export const siteData = {
         adhesive: "Acrylic",
         thickness: "45-50 Micron"
       },
-      image: "/images/tapes/amazon-tape.webp"
+      image: "/images/tapes/amazon-tape-v2.webp"
     },
     {
       id: "flipkart-tape",
@@ -107,10 +107,10 @@ export const siteData = {
         thickness: "38-50 Micron",
         width: "12mm / 18mm / 24mm / 48mm / 72mm"
       },
-      image: "/images/bopp-transparent/boop-trans-tape-1.webp",
+      image: "/images/bopp-transparent/boop-trans-tape-1-v2.webp",
       images: [
-        "/images/bopp-transparent/boop-trans-tape-1.webp",
-        "/images/bopp-transparent/boop-trans-tape-2.webp"
+        "/images/bopp-transparent/boop-trans-tape-1-v2.webp",
+        "/images/bopp-transparent/boop-trans-tape-2-v2.webp"
       ]
     },
     {
