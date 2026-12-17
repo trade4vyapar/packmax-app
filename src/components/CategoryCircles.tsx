@@ -39,14 +39,14 @@ function Circle({ item }: { item: CategoryItem }) {
       transition={{ type: "spring", stiffness: 300, damping: 20 }}
       className="group shrink-0 flex flex-col items-center text-center w-[140px] sm:w-[160px]"
     >
-      <div className="relative w-24 h-24 sm:w-28 sm:h-28 rounded-full bg-white shadow-md border border-[var(--color-border)] overflow-hidden mb-3 transition-all duration-300 group-hover:shadow-xl group-hover:border-[var(--color-cta)] group-hover:scale-105">
+      <div className="relative w-24 h-24 sm:w-28 sm:h-28 rounded-2xl bg-white shadow-md border border-[var(--color-border)] overflow-hidden mb-3 transition-all duration-300 group-hover:shadow-xl group-hover:border-[var(--color-cta)] group-hover:scale-105">
         <img
           src={item.image}
           alt={item.label}
           loading="lazy"
           className="absolute inset-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
         />
-        <span className="absolute inset-0 rounded-full ring-2 ring-transparent group-hover:ring-[var(--color-cta)] transition-all duration-300" />
+        <span className="absolute inset-0 rounded-2xl ring-2 ring-transparent group-hover:ring-[var(--color-cta)] transition-all duration-300" />
       </div>
 
       <span className="text-[12px] sm:text-[13px] font-bold text-[var(--color-heading)] group-hover:text-[var(--color-cta)] transition-colors leading-tight">
