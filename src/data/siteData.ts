@@ -110,10 +110,7 @@ export const siteData = {
       image: "/images/bopp-transparent/boop-trans-tape-1.webp",
       images: [
         "/images/bopp-transparent/boop-trans-tape-1.webp",
-        "/images/bopp-transparent/boop-trans-tape-2.webp",
-        "/images/bopp-transparent/boop-trans-tape-3.webp",
-        "/images/bopp-transparent/boop-trans-tape-4.webp",
-        "/images/bopp-transparent/boop-trans-tape-5.webp"
+        "/images/bopp-transparent/boop-trans-tape-2.webp"
       ]
     },
     {
